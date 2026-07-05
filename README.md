@@ -61,14 +61,13 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pnpm/pnpm-original.svg" alt="pnpm" width="40" height="40"/>
 </p>
 
-<h3 align="left">🏅 Milestones</h3>
+<h3 align="left">⚡ Code Ethos</h3>
+
 <p align="left">
-  ✅ <b>OSS Contributor</b> — 16 PRs, 9 merged across openclaude, new-api, htmlparser2, and more<br/>
-  ✅ <b>gravirei-cli</b> — Built a terminal AI agent inspired by claude-code, from scratch<br/>
-  ✅ <b>Privacy-first Engineer</b> — All client-side apps: HabitFlow, Smart Image Compression (zero-upload)<br/>
-  ✅ <b>REIS Architect</b> — Roadmap Execution & Implementation System for end-to-end project tracking<br/>
-  ✅ <b>RUET CS Undergrad</b> — Studying Computer Science at Bangladesh's top engineering university<br/>
-  🎯 <b>Polyglot Programmer</b> — Shipping production code in TypeScript, Go, Python, and Rust
+  🔒 <b>Privacy by default</b> — your data stays yours<br/>
+  🦾 <b>TypeScript native</b> — types are documentation<br/>
+  🧠 <b>Architecture over hacks</b> — clean code ships farther<br/>
+  🚢 <b>Ship, learn, iterate</b> — done beats perfect
 </p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gravirei&theme=github-dark&hide_border=true" width="100%"/>
