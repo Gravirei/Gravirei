@@ -64,18 +64,9 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pnpm/pnpm-original.svg" alt="pnpm" width="40" height="40"/>
 </p>
 
-<h3 align="left">⚡ Code Ethos</h3>
-
-<p align="left">
-  🔒 <b>Privacy by default</b> — your data stays yours<br/>
-  🦾 <b>TypeScript native</b> — types are documentation<br/>
-  🧠 <b>Architecture over hacks</b> — clean code ships farther<br/>
-  🚢 <b>Ship, learn, iterate</b> — done beats perfect<br/>
-  📖 <b>Read code daily</b> — great writers are great readers first<br/>
-  🔁 <b>Open source by heart</b> — give back, build together<br/>
-  🎯 <b>User first</b> — features don't matter if people can't use them<br/>
-  ☕ <b>Happy coding</b> — passion over pressure, always
-</p>
+| 💬 **Code & Curiosity** | 🎞️ **Visual Vibe** |
+| :--- | :--- |
+| 🔒 **Privacy by default** — your data stays yours<br>🦾 **TypeScript native** — types are documentation<br>🧠 **Architecture over hacks** — clean code ships farther<br>🚢 **Ship, learn, iterate** — done beats perfect<br>📖 **Read code daily** — great writers are great readers first<br>🔁 **Open source by heart** — give back, build together<br>🎯 **User first** — features don't matter if people can't use them<br>☕ **Happy coding** — passion over pressure, always | <img src="coding-typing.gif" width="300"/> |
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gravirei&theme=github-dark&hide_border=true" width="100%"/>
 
