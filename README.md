@@ -78,7 +78,7 @@
       ☕ <b>Happy coding</b> — passion over pressure, always
     </td>
     <td width="35%" align="center">
-      🎬 <b>Flow State</b><br><br>
+      🎬 <b>Me at now</b><br><br>
       <img src="coding-typing.gif" width="100%"/>
     </td>
   </tr>
