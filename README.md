@@ -64,9 +64,9 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pnpm/pnpm-original.svg" alt="pnpm" width="40" height="40"/>
 </p>
 
-<table width="100%">
+<table width="100%" cellpadding="0" cellspacing="0" style="border-collapse: collapse; table-layout: fixed;">
   <tr>
-    <td width="65%">
+    <td width="65%" valign="top" style="padding: 0;">
       💡 <b>Think Tank</b><br><br>
       🔒 <b>Privacy by default</b> — your data stays yours<br>
       🦾 <b>TypeScript native</b> — types are documentation<br>
@@ -77,7 +77,7 @@
       🎯 <b>User first</b> — features don't matter if people can't use them<br>
       ☕ <b>Happy coding</b> — passion over pressure, always
     </td>
-    <td width="35%" align="center">
+    <td width="35%" align="center" valign="top" style="padding: 0;">
       🎬 <b>Me at now</b><br><br>
       <img src="coding-typing.gif" width="100%"/>
     </td>
