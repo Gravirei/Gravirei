@@ -64,7 +64,7 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pnpm/pnpm-original.svg" alt="pnpm" width="40" height="40"/>
 </p>
 
-<table>
+<table width="100%">
   <tr>
     <td width="65%">
       💡 <b>Think Tank</b><br><br>
