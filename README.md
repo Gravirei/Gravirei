@@ -67,7 +67,11 @@
   🔒 <b>Privacy by default</b> — your data stays yours<br/>
   🦾 <b>TypeScript native</b> — types are documentation<br/>
   🧠 <b>Architecture over hacks</b> — clean code ships farther<br/>
-  🚢 <b>Ship, learn, iterate</b> — done beats perfect
+  🚢 <b>Ship, learn, iterate</b> — done beats perfect<br/>
+  📖 <b>Read code daily</b> — great writers are great readers first<br/>
+  🔁 <b>Open source by heart</b> — give back, build together<br/>
+  🎯 <b>User first</b> — features don't matter if people can't use them<br/>
+  ☕ <b>Happy coding</b> — passion over pressure, always
 </p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gravirei&theme=github-dark&hide_border=true" width="100%"/>
