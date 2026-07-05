@@ -66,7 +66,7 @@
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="65%">
       💡 <b>Think Tank</b><br><br>
       🔒 <b>Privacy by default</b> — your data stays yours<br>
       🦾 <b>TypeScript native</b> — types are documentation<br>
@@ -77,7 +77,7 @@
       🎯 <b>User first</b> — features don't matter if people can't use them<br>
       ☕ <b>Happy coding</b> — passion over pressure, always
     </td>
-    <td width="50%" align="center">
+    <td width="35%" align="center">
       🎬 <b>Flow State</b><br><br>
       <img src="coding-typing.gif" width="100%"/>
     </td>
