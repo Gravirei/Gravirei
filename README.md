@@ -79,19 +79,7 @@
     </td>
     <td width="35%" align="center" valign="top" style="padding: 0;">
       🎬 <b>Me at now</b><br><br>
-      <img src="coding-typing.gif" width="100%"/><br><br>
-      <details>
-        <summary><b>📊 Weekly Coding</b></summary>
-        <pre style="text-align: left; display: inline-block;">
-TypeScript  ████████████████░  14h 32m
-Go          ████████░░░░░░░░░   7h 10m
-Python      ████░░░░░░░░░░░░░   3h 45m
-Rust        ██░░░░░░░░░░░░░░░   2h 08m
-C++         █░░░░░░░░░░░░░░░░   1h 15m
-
-💻 Total: 28h 50m
-        </pre>
-      </details>
+      <img src="coding-typing.gif" width="100%"/>
     </td>
   </tr>
 </table>
