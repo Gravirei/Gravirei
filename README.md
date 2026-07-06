@@ -84,7 +84,7 @@
   </tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gravirei&theme=github-dark&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Gravirei&theme=dracula&hide_border=true" width="100%"/>
 
 ## 📊 WakaTime Stats
 
