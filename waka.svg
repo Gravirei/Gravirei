@@ -1,0 +1,735 @@
+<svg
+  width="495"
+  height="605"
+  viewBox="0 0 495 605"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="descId"
+>
+  <title id="titleId"></title>
+  <desc id="descId"></desc>
+  <style>
+    .header {
+      font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
+      fill: #2f80ed;
+      animation: fadeInAnimation 0.8s ease-in-out forwards;
+    }
+    @supports(-moz-appearance: auto) {
+      .header { font-size: 15.5px; }
+    }
+    .stat {
+      font: 600 14px 'Segoe UI', Ubuntu, "Helvetica Neue", Sans-Serif; fill: #f0f6fc;
+    }
+    @supports(-moz-appearance: auto) {
+      .stat { font-size:12px; }
+    }
+    .stagger {
+      opacity: 0;
+      animation: fadeInAnimation 0.3s ease-in-out forwards;
+    }
+    .not_bold { font-weight: 400 }
+    .bold { font-weight: 700 }
+    @keyframes slideInAnimation {
+      from { width: 0; }
+      to { width: calc(100%-100px); }
+    }
+    @keyframes growWidthAnimation {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+    .lang-name { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #f0f6fc }
+    #rect-mask rect{
+      animation: slideInAnimation 1s ease-in-out forwards;
+    }
+    .lang-progress{
+      animation: growWidthAnimation 0.6s ease-in-out forwards;
+    }
+    @keyframes scaleInAnimation {
+      from { transform: translate(-5px, 5px) scale(0); }
+      to { transform: translate(-5px, 5px) scale(1); }
+    }
+    @keyframes fadeInAnimation {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+
+  <rect
+    data-testid="card-bg"
+    x="0.5"
+    y="0.5"
+    rx="4.5"
+    height="99%"
+    stroke="#e4e2e2"
+    width="494"
+    fill="#00000000"
+    stroke-opacity="0"
+  />
+
+  <g
+    data-testid="main-card-body"
+    transform="translate(0, 25)"
+  >
+    <svg x="0" y="0" width="100%">
+      <mask id="rect-mask">
+        <rect x="25" y="0" width="440" height="8" fill="white" rx="5" />
+      </mask>
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="0.0"
+        y="0"
+        width="61.016291698991466"
+        height="8"
+        fill="#3178c6"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="61.016291698991466"
+        y="0"
+        width="56.80275407292475"
+        height="8"
+        fill="#f1e05a"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="117.81904577191622"
+        y="0"
+        width="48.74903025601241"
+        height="8"
+        fill="#dea584"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="166.56807602792864"
+        y="0"
+        width="41.922032583397986"
+        height="8"
+        fill="#3572A5"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="208.49010861132663"
+        y="0"
+        width="37.28180760279287"
+        height="8"
+        fill="#00ADD8"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="245.7719162141195"
+        y="0"
+        width="28.289371605896044"
+        height="8"
+        fill="#cb171e"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="274.06128782001554"
+        y="0"
+        width="25.46256788207913"
+        height="8"
+        fill="#083fa1"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="299.5238557020947"
+        y="0"
+        width="21.174359968968194"
+        height="8"
+        fill="#A97BFF"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="320.6982156710629"
+        y="0"
+        width="19.179596586501162"
+        height="8"
+        fill="#292929"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="339.8778122575641"
+        y="0"
+        width="15.787432117920869"
+        height="8"
+        fill="#e34c26"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="355.6652443754849"
+        y="0"
+        width="13.600659425911559"
+        height="8"
+        fill="#ff5a03"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="369.26590380139646"
+        y="0"
+        width="11.23254460822343"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="380.49844840961987"
+        y="0"
+        width="9.05643910007758"
+        height="8"
+        fill="#012456"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="389.55488750969744"
+        y="0"
+        width="7.5950349107835535"
+        height="8"
+        fill="#b07219"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="397.149922420481"
+        y="0"
+        width="5.984290147401087"
+        height="8"
+        fill="#9c4221"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="403.1342125678821"
+        y="0"
+        width="4.9495733126454615"
+        height="8"
+        fill="#237346"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="408.08378588052756"
+        y="0"
+        width="4.160201706749418"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="412.243987587277"
+        y="0"
+        width="3.8188518231186968"
+        height="8"
+        fill="#0060ac"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="416.06283941039567"
+        y="0"
+        width="3.3281613653995348"
+        height="8"
+        fill="#a86454"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="419.3910007757952"
+        y="0"
+        width="3.0401474010861134"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="422.4311481768813"
+        y="0"
+        width="2.5921256788207914"
+        height="8"
+        fill="#663399"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="425.0232738557021"
+        y="0"
+        width="2.35744763382467"
+        height="8"
+        fill="#179C7D"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="427.38072148952676"
+        y="0"
+        width="2.016097750193949"
+        height="8"
+        fill="#41b883"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="429.3968192397207"
+        y="0"
+        width="1.834755624515128"
+        height="8"
+        fill="#EB8CEB"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="431.2315748642358"
+        y="0"
+        width="1.4934057408844066"
+        height="8"
+        fill="#2A6277"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="432.7249806051202"
+        y="0"
+        width="1.2587276958882856"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="433.9837083010085"
+        y="0"
+        width="1.0773855702094648"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="435.06109387121796"
+        y="0"
+        width="0.8747090768037238"
+        height="8"
+        fill="#3D6117"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="435.93580294802166"
+        y="0"
+        width="0.693366951124903"
+        height="8"
+        fill="#F44D27"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="436.6291698991466"
+        y="0"
+        width="0.6186966640806827"
+        height="8"
+        fill="#4F5D95"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="437.24786656322726"
+        y="0"
+        width="0.5440263770364624"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="437.7918929402637"
+        y="0"
+        width="0.46935608999224204"
+        height="8"
+        fill="#5ce600"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="438.26124903025595"
+        y="0"
+        width="0.41602017067494185"
+        height="8"
+        fill="#ff6347"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="438.6772692009309"
+        y="0"
+        width="0.35201706749418155"
+        height="8"
+        fill="#c6538c"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.02928626842504"
+        y="0"
+        width="0.28801396431342124"
+        height="8"
+        fill="#C1F12E"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.31730023273843"
+        y="0"
+        width="0.23467804499612102"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.5519782777346"
+        y="0"
+        width="0.1813421256788208"
+        height="8"
+        fill="#d1dbe0"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.7333204034134"
+        y="0"
+        width="0.12800620636152055"
+        height="8"
+        fill="#74283c"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.86132660977495"
+        y="0"
+        width="0.08533747090768037"
+        height="8"
+        fill="#858585"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.94666408068264"
+        y="0"
+        width="0.03200155159038014"
+        height="8"
+        fill="#4298b8"
+      />
+      <rect
+        mask="url(#rect-mask)"
+        data-testid="lang-progress"
+        x="439.978665632273"
+        y="0"
+        width="0.021334367726920093"
+        height="8"
+        fill="#00B4AB"
+      />
+    <g transform="translate(25, 25)">
+      <circle cx="5" cy="6" r="5" fill="#3178c6" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        TypeScript - 95 hrs 20 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 25)">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        JavaScript - 88 hrs 45 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 50)">
+      <circle cx="5" cy="6" r="5" fill="#dea584" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Rust - 76 hrs 10 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 50)">
+      <circle cx="5" cy="6" r="5" fill="#3572A5" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Python - 65 hrs 30 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 75)">
+      <circle cx="5" cy="6" r="5" fill="#00ADD8" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Go - 58 hrs 15 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 75)">
+      <circle cx="5" cy="6" r="5" fill="#cb171e" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        YAML - 44 hrs 12 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 100)">
+      <circle cx="5" cy="6" r="5" fill="#083fa1" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Markdown - 39 hrs 47 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 100)">
+      <circle cx="5" cy="6" r="5" fill="#A97BFF" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Kotlin - 33 hrs 5 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 125)">
+      <circle cx="5" cy="6" r="5" fill="#292929" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        JSON - 29 hrs 58 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 125)">
+      <circle cx="5" cy="6" r="5" fill="#e34c26" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        HTML - 24 hrs 40 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 150)">
+      <circle cx="5" cy="6" r="5" fill="#ff5a03" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Astro - 21 hrs 15 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 150)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Text - 17 hrs 33 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 175)">
+      <circle cx="5" cy="6" r="5" fill="#012456" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        PowerShell - 14 hrs 9 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 175)">
+      <circle cx="5" cy="6" r="5" fill="#b07219" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Java - 11 hrs 52 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 200)">
+      <circle cx="5" cy="6" r="5" fill="#9c4221" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        TOML - 9 hrs 21 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 200)">
+      <circle cx="5" cy="6" r="5" fill="#237346" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        CSV - 7 hrs 44 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 225)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Vue.js - 6 hrs 30 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 225)">
+      <circle cx="5" cy="6" r="5" fill="#0060ac" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        XML - 5 hrs 58 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 250)">
+      <circle cx="5" cy="6" r="5" fill="#a86454" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Pug - 5 hrs 12 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 250)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Bash - 4 hrs 45 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 275)">
+      <circle cx="5" cy="6" r="5" fill="#663399" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        CSS - 4 hrs 3 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 275)">
+      <circle cx="5" cy="6" r="5" fill="#179C7D" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        M3U - 3 hrs 41 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 300)">
+      <circle cx="5" cy="6" r="5" fill="#41b883" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Vue - 3 hrs 9 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 300)">
+      <circle cx="5" cy="6" r="5" fill="#EB8CEB" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        XSLT - 2 hrs 52 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 325)">
+      <circle cx="5" cy="6" r="5" fill="#2A6277" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Java Properties - 2 hrs 20 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 325)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Docker - 1 hrs 58 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 350)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Git - 1 hrs 41 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 350)">
+      <circle cx="5" cy="6" r="5" fill="#3D6117" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        TeX - 1 hrs 22 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 375)">
+      <circle cx="5" cy="6" r="5" fill="#F44D27" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Git Config - 1 hrs 5 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 375)">
+      <circle cx="5" cy="6" r="5" fill="#4F5D95" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        PHP - 58 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 400)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        TSConfig - 51 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 400)">
+      <circle cx="5" cy="6" r="5" fill="#5ce600" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        OpenEdge ABL - 44 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 425)">
+      <circle cx="5" cy="6" r="5" fill="#ff6347" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Stylus - 39 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 425)">
+      <circle cx="5" cy="6" r="5" fill="#c6538c" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        SCSS - 33 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 450)">
+      <circle cx="5" cy="6" r="5" fill="#C1F12E" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Batchfile - 27 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 450)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Raw token data - 22 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 475)">
+      <circle cx="5" cy="6" r="5" fill="#d1dbe0" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        INI - 17 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 475)">
+      <circle cx="5" cy="6" r="5" fill="#74283c" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Prolog - 12 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 500)">
+      <circle cx="5" cy="6" r="5" fill="#858585" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Image (svg) - 8 mins
+      </text>
+    </g>
+  
+    <g transform="translate(230, 500)">
+      <circle cx="5" cy="6" r="5" fill="#4298b8" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Groovy - 3 mins
+      </text>
+    </g>
+  
+    <g transform="translate(25, 525)">
+      <circle cx="5" cy="6" r="5" fill="#00B4AB" />
+      <text data-testid="lang-name" x="15" y="10" class='lang-name'>
+        Dart - 2 mins
+      </text>
+    </g>
+    </svg>
+  </g>
+</svg>

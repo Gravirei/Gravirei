@@ -86,6 +86,10 @@
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gravirei&theme=github-dark&hide_border=true" width="100%"/>
 
+## 📊 WakaTime Stats
+
+<img src="waka.svg" width="495"/>
+
 ## Projects
 
 - 🎯 **[HabitFlow](https://github.com/Gravirei/HabitFlow)** — Privacy-focused habit tracker built with React + TypeScript. All data stays on-device.
