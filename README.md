@@ -88,7 +88,7 @@
 
 ## 📊 WakaTime Stats
 
-<img src="waka.svg" width="495"/>
+<img src="waka.svg" width="100%" style="max-width:495px;"/>
 
 ## Projects
 
