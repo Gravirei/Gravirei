@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=Gravirei&label=Profile%20views&color=0e75b6&style=flat" /> </p>
 
-- 🔭 I'm currently hacking on **REIS** — roadmap execution system
+- 🔭 I'm currently hacking on **twigpine.com** and **twigpine/{openclaude, node, zero}**
 - 🌱 I'm learning **System Design** & **Distributed Systems**
 - 💬 Ask me about **TypeScript, Go, React, Rust**
 - 📫 Reach me on **X: @spellgravirei**
